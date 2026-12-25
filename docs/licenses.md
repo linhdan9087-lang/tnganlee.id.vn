@@ -1,8 +1,10 @@
 # Danh sách giấy phép & nguồn tài nguyên
 
-| Thành phần | Tên | Nguồn tải / Tạo | Giấy phép |
-| :--- | :--- | :--- | :--- |
-| Theme | [Điền tên theme trên WP, VD: Astra] | WordPress.org | GPLv2+ |
-| Plugin | [Điền tên plugin 1, plugin 2...] | WordPress.org | GPLv2+ |
-| Hình ảnh (AI) | Ảnh minh họa bài viết / banner | Tạo bởi AI ([tên công cụ AI]) | Sử dụng cho đồ án học tập |
-| Hình ảnh (Khác) | Ảnh minh họa nội dung | Tự thiết kế trên WordPress / Google (có dẫn nguồn) | Tự tạo / Theo nguồn gốc |
+| Thành phần | Tên | Nguồn tải | Giấy phép |
+|---|---|---|---|
+| Theme | Astra | WordPress.org (`https://wordpress.org/themes/astra/`) | GPLv2+ |
+| Plugin | Spectra | WordPress.org (`https://wordpress.org/plugins/ultimate-addons-for-gutenberg/`) | GPLv2+ |
+| Plugin | SureRank | WordPress.org / nhà phát triển gốc (bổ sung link gốc) | GPLv2+ |
+| Plugin | SureCookie | WordPress.org / nhà phát triển gốc (bổ sung link gốc) | GPLv2+ |
+| Hình ảnh | Ảnh tư liệu Pexels (`pexels-photo-30858451-1024x682.jpeg`) | Pexels (bổ sung link ảnh/tác giả gốc) | Pexels License |
+| Nội dung & AI | Bài viết, cấu trúc EduAI (hỗ trợ soạn/sửa bởi Gemini) | Nhóm thực hiện dự án `tnganlee.id.vn` | Nội dung học tập (xem `docs/ai-log.md`) |
